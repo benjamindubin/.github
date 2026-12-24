@@ -1,0 +1,46 @@
+name: Report a problem
+description: Something does not work as the README says.
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The commands or actions that lead to the problem, in order.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release or commit you use.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Your operating system. Add your terminal if the project runs in one, and the version of the program it runs in if it is an add-on.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Error text or the output of the repository's check command.
+      render: text
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed or replaced any private paths, credentials and text.
+          required: true
+        - label: This is not a security problem. Those are reported in private from this repository's Security and quality tab.
+          required: true
